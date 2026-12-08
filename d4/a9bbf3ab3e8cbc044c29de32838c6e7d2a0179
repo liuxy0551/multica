@@ -1,0 +1,49 @@
+apps/docs/content/docs/cli.fr.mdx
+  s_bb9bf90fc35c89::t_ca1e036958274f 440-456,593-595
+apps/docs/content/docs/cli.ja.mdx
+  s_bb9bf90fc35c89::t_044a1d0ea92ade 440-456,585-587
+apps/docs/content/docs/cli.ko.mdx
+  s_bb9bf90fc35c89::t_bf30823d91b6c3 440-456,585-587
+apps/docs/content/docs/cli.mdx
+  s_bb9bf90fc35c89::t_b8715da26a0be9 449-465,602-604
+apps/docs/content/docs/cli.pt-BR.mdx
+  s_bb9bf90fc35c89::t_f99154565d8721 440-456,593-595
+apps/docs/content/docs/cli.zh-Hant.mdx
+  s_bb9bf90fc35c89::t_0bab45661cf2a9 431-447,576-578
+apps/docs/content/docs/cli.zh.mdx
+  s_bb9bf90fc35c89::t_006f791d61f200 440-456,585-587
+server/cmd/multica/cmd_chat.go
+  s_b59744e383649b::t_5c6943abfe4fb8 17,56
+server/cmd/multica/cmd_chat_session.go
+  s_bb9bf90fc35c89::t_4bcaef94baacd0 1-291
+server/cmd/multica/cmd_chat_session_test.go
+  s_bb9bf90fc35c89::t_c3974d45c4b56b 1-363
+server/cmd/multica/cmd_confirm.go
+  s_bb9bf90fc35c89::t_d7160fb0489d88 1-26
+server/cmd/multica/cmd_inbox.go
+  s_bb9bf90fc35c89::t_a257cc42c0da28 660
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d4a9bbf3ab3e8cbc044c29de32838c6e7d2a0179",
+  "prompts": {},
+  "sessions": {
+    "s_b59744e383649b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2547a-4457-74d3-936e-2d79c03d5184",
+        "model": "unknown"
+      },
+      "human_author": "liuyi <liuyi@dtstack.com>"
+    },
+    "s_bb9bf90fc35c89": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25487-dceb-72b2-ada6-3dfadff14f10",
+        "model": "unknown"
+      },
+      "human_author": "liuyi <liuyi@dtstack.com>"
+    }
+  }
+}
