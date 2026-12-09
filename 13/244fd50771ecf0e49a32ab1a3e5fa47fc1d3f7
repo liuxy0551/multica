@@ -1,0 +1,33 @@
+packages/views/editor/extensions/index.ts
+  s_9db1a40ccf3452::t_4cc2020e325fee 151,288
+packages/views/editor/extensions/slash-command-suggestion.test.tsx
+  s_9db1a40ccf3452::t_a6e05fc2b7abca 3,5,7,83,88,104-110,112-118,120-124,126-129,136-139,142-143
+  s_9db1a40ccf3452::t_4cc2020e325fee 94-95
+  s_9db1a40ccf3452::t_2b839aff1d1163 111,125,130-135
+  s_9db1a40ccf3452::t_e93f07fc6e3caf 119,140-141
+packages/views/editor/extensions/slash-command-suggestion.tsx
+  s_9db1a40ccf3452::t_5c1b7e12ee4660 18,23,220,222-223,225-228
+  s_9db1a40ccf3452::t_4cc2020e325fee 202,221,224,270,282
+packages/views/editor/content-editor.tsx
+  s_9db1a40ccf3452::t_4cc2020e325fee 229,442,479,595,679
+packages/views/chat/components/chat-input.tsx
+  s_9db1a40ccf3452::t_4cc2020e325fee 937
+packages/views/chat/components/chat-input.test.tsx
+  s_9db1a40ccf3452::t_e93f07fc6e3caf 403-411
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "13244fd50771ecf0e49a32ab1a3e5fa47fc1d3f7",
+  "prompts": {},
+  "sessions": {
+    "s_9db1a40ccf3452": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a254b1-9996-7d33-8212-7ba9945327b6",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "liuyi <liuyi@dtstack.com>"
+    }
+  }
+}
