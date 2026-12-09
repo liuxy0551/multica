@@ -1,0 +1,25 @@
+packages/core/realtime/use-realtime-sync.test.ts
+  s_a6f53a715c3929::t_170eebd42df8c4 259,287-302
+packages/core/realtime/use-realtime-sync.ts
+  s_a6f53a715c3929::t_b02ce8270c0402 425
+server/pkg/protocol/messages.go
+  s_a6f53a715c3929::t_e6c66b8c892352 509
+server/pkg/protocol/messages_test.go
+  s_a6f53a715c3929::t_fb4a2991c686da 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5f225ce11ab3603f7127798c46731a2a1005fa91",
+  "prompts": {},
+  "sessions": {
+    "s_a6f53a715c3929": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25889-d750-7600-a29e-d57a8b7c3edd",
+        "model": "unknown"
+      },
+      "human_author": "liuyi <liuyi@dtstack.com>"
+    }
+  }
+}
