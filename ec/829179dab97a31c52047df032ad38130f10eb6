@@ -1,0 +1,19 @@
+packages/ui/components/ui/data-table.tsx
+  s_abcfa8f9637833::t_28934e377fb631 427-428,430
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ec829179dab97a31c52047df032ad38130f10eb6",
+  "prompts": {},
+  "sessions": {
+    "s_abcfa8f9637833": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f43-5faa-7803-b0bf-477b79b2f688",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "liuyi <liuyi@dtstack.com>"
+    }
+  }
+}
